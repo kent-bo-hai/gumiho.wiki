@@ -1,4 +1,3 @@
-```
 Key Word	PostgreSQL	SQL:2011	SQL:2008	SQL-92
 A	 	non-reserved	non-reserved	 
 ABORT	non-reserved	 	 	 
@@ -757,4 +756,3 @@ XMLVALIDATE	 	reserved	reserved
 YEAR	non-reserved	reserved	reserved	reserved
 YES	non-reserved	non-reserved	non-reserved	 
 ZONE	non-reserved	non-reserved	non-reserved	reserved
-```
